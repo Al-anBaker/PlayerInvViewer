@@ -95,7 +95,7 @@ class App(QWidget):
         urls = [
             ITEM_ASSET_BASE + item_id.replace('minecraft:', '') + '.png',
             BLOCK_ASSET_BASE + item_id.replace('minecraft:', '') + '.png',
-            ENTITY_ASSET_BASE + item_id.replace('minecraft:', '') + '.png'
+            ENTITY_ASSET_BASE + item_id.replace('minecraft:', '/') + item_id.replace('minecraft:', '') +.png'
         ]
 
         for url in urls:
